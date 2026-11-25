@@ -1,107 +1,107 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-11-25",
   "data": {
     "Beras Medium": {
-      "harga": 13218,
-      "harga_lama": 13218,
+      "harga": 13213,
+      "harga_lama": 13213,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Beras Premium": {
-      "harga": 14885,
-      "harga_lama": 14885,
+      "harga": 14882,
+      "harga_lama": 14882,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Beras SPHP Bulog": {
       "harga": 11921,
       "harga_lama": 11921,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Gula Pasir Curah": {
-      "harga": 17353,
-      "harga_lama": 17353,
+      "harga": 17369,
+      "harga_lama": 17369,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Minyak Goreng Sawit Kemasan Premium": {
       "harga": 21753,
       "harga_lama": 21753,
       "satuan": "lt",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Minyak Goreng Sawit Curah": {
       "harga": 19106,
       "harga_lama": 19106,
       "satuan": "lt",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Minyakita": {
       "harga": 15688,
       "harga_lama": 15688,
       "satuan": "lt",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Daging Sapi Paha Belakang": {
       "harga": 133649,
       "harga_lama": 133649,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Daging Ayam Ras": {
-      "harga": 34283,
-      "harga_lama": 34283,
+      "harga": 33879,
+      "harga_lama": 33879,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Telur Ayam Ras": {
-      "harga": 23194,
-      "harga_lama": 23194,
+      "harga": 23198,
+      "harga_lama": 23198,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Tepung Terigu": {
-      "harga": 11533,
-      "harga_lama": 11533,
+      "harga": 11529,
+      "harga_lama": 11529,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Kedelai Impor": {
       "harga": 12322,
       "harga_lama": 12322,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Cabai Merah Keriting": {
-      "harga": 46863,
-      "harga_lama": 46863,
+      "harga": 47417,
+      "harga_lama": 47417,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Cabai Rawit Merah": {
-      "harga": 58620,
-      "harga_lama": 58620,
+      "harga": 57747,
+      "harga_lama": 57747,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Cabai Merah Besar": {
-      "harga": 34075,
-      "harga_lama": 34075,
+      "harga": 33939,
+      "harga_lama": 33939,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Bawang Merah": {
-      "harga": 28656,
-      "harga_lama": 28656,
+      "harga": 28607,
+      "harga_lama": 28607,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     },
     "Bawang Putih Honan": {
-      "harga": 27368,
-      "harga_lama": 27368,
+      "harga": 27298,
+      "harga_lama": 27298,
       "satuan": "kg",
-      "tanggal": "2026-11-24"
+      "tanggal": "2026-11-25"
     }
   }
 }
