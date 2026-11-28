@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-28",
   "data": {
     "Beras Medium": {
       "harga": 13211,
@@ -8,7 +8,7 @@
       "tanggal": "2026-11-27"
     },
     "Beras Premium": {
-      "harga": 14884,
+      "harga": 14885,
       "harga_lama": 14884,
       "satuan": "kg",
       "tanggal": "2026-11-27"
@@ -20,19 +20,19 @@
       "tanggal": "2026-11-27"
     },
     "Gula Pasir Curah": {
-      "harga": 17365,
+      "harga": 17367,
       "harga_lama": 17365,
       "satuan": "kg",
       "tanggal": "2026-11-27"
     },
     "Minyak Goreng Sawit Kemasan Premium": {
-      "harga": 21807,
+      "harga": 21816,
       "harga_lama": 21807,
       "satuan": "lt",
       "tanggal": "2026-11-27"
     },
     "Minyak Goreng Sawit Curah": {
-      "harga": 19078,
+      "harga": 19031,
       "harga_lama": 19078,
       "satuan": "lt",
       "tanggal": "2026-11-27"
@@ -50,13 +50,13 @@
       "tanggal": "2026-11-27"
     },
     "Daging Ayam Ras": {
-      "harga": 33590,
+      "harga": 33647,
       "harga_lama": 33590,
       "satuan": "kg",
       "tanggal": "2026-11-27"
     },
     "Telur Ayam Ras": {
-      "harga": 23211,
+      "harga": 23141,
       "harga_lama": 23211,
       "satuan": "kg",
       "tanggal": "2026-11-27"
@@ -74,31 +74,31 @@
       "tanggal": "2026-11-27"
     },
     "Cabai Merah Keriting": {
-      "harga": 47042,
+      "harga": 47054,
       "harga_lama": 47042,
       "satuan": "kg",
       "tanggal": "2026-11-27"
     },
     "Cabai Rawit Merah": {
-      "harga": 56463,
+      "harga": 55143,
       "harga_lama": 56463,
       "satuan": "kg",
       "tanggal": "2026-11-27"
     },
     "Cabai Merah Besar": {
-      "harga": 33759,
+      "harga": 33772,
       "harga_lama": 33759,
       "satuan": "kg",
       "tanggal": "2026-11-27"
     },
     "Bawang Merah": {
-      "harga": 28802,
+      "harga": 28776,
       "harga_lama": 28802,
       "satuan": "kg",
       "tanggal": "2026-11-27"
     },
     "Bawang Putih Honan": {
-      "harga": 27326,
+      "harga": 27289,
       "harga_lama": 27326,
       "satuan": "kg",
       "tanggal": "2026-11-27"
