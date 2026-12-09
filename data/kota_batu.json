@@ -1,101 +1,101 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "data": {
     "Beras Medium": {
       "harga": 13500,
       "harga_lama": 13500,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Beras Premium": {
       "harga": 14900,
       "harga_lama": 14900,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Beras SPHP Bulog": {
       "harga": 12000,
       "harga_lama": 12000,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Gula Pasir Curah": {
       "harga": 17500,
       "harga_lama": 17500,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Minyak Goreng Sawit Kemasan Premium": {
       "harga": 22000,
       "harga_lama": 22000,
       "satuan": "lt",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Minyakita": {
       "harga": 15700,
       "harga_lama": 15700,
       "satuan": "lt",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Daging Sapi Paha Belakang": {
       "harga": 137500,
       "harga_lama": 137500,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Daging Ayam Ras": {
-      "harga": 34000,
+      "harga": 35000,
       "harga_lama": 34000,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Telur Ayam Ras": {
       "harga": 25000,
       "harga_lama": 25000,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Tepung Terigu": {
       "harga": 12000,
       "harga_lama": 12000,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Kedelai Impor": {
       "harga": 13000,
-      "harga_lama": 12500,
+      "harga_lama": 13000,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Cabai Merah Keriting": {
       "harga": 50000,
       "harga_lama": 50000,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Cabai Rawit Merah": {
       "harga": 62500,
-      "harga_lama": 60000,
+      "harga_lama": 62500,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Cabai Merah Besar": {
       "harga": 35000,
       "harga_lama": 35000,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Bawang Merah": {
       "harga": 29000,
       "harga_lama": 29000,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     },
     "Bawang Putih Honan": {
       "harga": 28000,
       "harga_lama": 28000,
       "satuan": "kg",
-      "tanggal": "2026-12-08"
+      "tanggal": "2026-12-09"
     }
   }
 }
